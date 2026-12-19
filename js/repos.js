@@ -14,6 +14,7 @@
       list.forEach(function (r) {
         var a = document.createElement('a'); a.className = 'card-link'; a.href = r.html_url;
         var tags = document.createElement('p'); tags.className = 'tags';
+        var pub = document.createElement('span'); pub.className = 'tag tag-green'; pub.textContent = 'Public'; tags.appendChild(pub);
         if (r.language) { var t = document.createElement('span'); t.className = 'tag'; t.textContent = r.language; tags.appendChild(t); }
         var h = document.createElement('h3'); h.textContent = r.name;
         var d = document.createElement('p'); d.textContent = r.description || 'Dépôt GitHub';
