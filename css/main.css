@@ -113,3 +113,9 @@ h1 + .cards, h1 + p + .cards { margin-top:24px; }
 .prose h2 { font-size:20px; margin:32px 0 8px; color:var(--blue); }
 .prose p { color:var(--text2); }
 @media (max-width:700px) { .cols2 { grid-template-columns:1fr; } .header-right { gap:24px; } }
+.theme-btn { display:inline-flex; align-items:center; gap:8px; }
+.theme-btn svg { flex:none; }
+[data-theme="dark"] .ico-sun { display:none; }
+:root:not([data-theme="dark"]) .ico-moon { display:none; }
+.prose code { background:var(--bg-alt); padding:1px 5px; border-radius:3px; }
+.prose ul { padding-left:22px; }
