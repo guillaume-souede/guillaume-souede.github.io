@@ -98,3 +98,18 @@ dialog label { display:block; padding:4px 0; cursor:pointer; }
 :root[data-theme=dark] .session-dot { background:#9ef0b4; }
 @media (max-width:700px) { .feature { padding:20px; gap:20px; } .feature-body { border-left:0; padding-left:0; border-top:2px solid var(--line); padding-top:16px; } .brand { font-size:22px; } }
 h1 + .cards, h1 + p + .cards { margin-top:24px; }
+.header-right { display:flex; align-items:center; gap:22px; }
+.lang { display:inline-flex; align-items:center; justify-content:center; color:var(--ink); padding:5px; border-radius:4px; }
+.lang:hover { background:var(--bg-alt); color:var(--blue); }
+.cols2 { grid-template-columns:repeat(auto-fill,minmax(420px,1fr)); }
+.cols3 { grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); }
+.entry { border:1px solid var(--line); border-left:4px solid var(--blue); padding:20px 22px 18px; background:var(--bg); }
+.entry h3 { margin:0 0 4px; font-size:18px; color:var(--ink); font-weight:700; }
+.entry p { font-size:15px; color:var(--text3); margin:0 0 8px; }
+.entry .org { font-weight:600; color:var(--blue); }
+.entry .meta { margin:0 0 12px; }
+.entry .tags { margin:0 0 10px; }
+.prose { max-width:820px; }
+.prose h2 { font-size:20px; margin:32px 0 8px; color:var(--blue); }
+.prose p { color:var(--text2); }
+@media (max-width:700px) { .cols2 { grid-template-columns:1fr; } .header-right { gap:14px; } }

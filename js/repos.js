@@ -4,9 +4,13 @@
   var USER = 'guillaume-souede';
   var limit = parseInt(box.getAttribute('data-limit') || '100', 10);
   var API = 'https://api.github.com';
+  var en = document.documentElement.lang === 'en';
+  var TX = en
+    ? { updated: 'Updated on', latest: 'Latest project', pub: 'Public', inLang: function (l) { return 'Project written in ' + l + '.'; }, generic: 'Project published on GitHub.', fb: 'My projects are available on ', loc: 'en-GB' }
+    : { updated: 'Mis à jour le', latest: 'Dernier projet', pub: 'Public', inLang: function (l) { return 'Projet réalisé en ' + l + '.'; }, generic: 'Projet publié sur GitHub.', fb: 'Mes projets sont disponibles sur ', loc: 'fr-FR' };
 
   function fallback() {
-    box.innerHTML = '<p>Mes projets sont disponibles sur <a href="https://github.com/' + USER + '">GitHub</a>.</p>';
+    box.innerHTML = '<p>' + TX.fb + '<a href="https://github.com/' + USER + '">GitHub</a>.</p>';
   }
 
   // Première phrase utile d'un README (texte brut, sans titres ni images).
@@ -35,7 +39,7 @@
       .then(function (x) { if (!x.ok) throw new Error(x.status); return x.text(); })
       .then(function (md) { return firstSentence(md); })
       .catch(function () { return ''; })
-      .then(function (s) { return s || (r.language ? 'Projet réalisé en ' + r.language + '.' : 'Projet publié sur GitHub.'); });
+      .then(function (s) { return s || (r.language ? TX.inLang(r.language) : TX.generic); });
   }
 
   function tag(cls, text) {
@@ -45,13 +49,13 @@
   function card(r, desc, latest) {
     var a = document.createElement('a'); a.className = 'card-link'; a.href = r.html_url;
     var tags = document.createElement('p'); tags.className = 'tags';
-    if (latest) tags.appendChild(tag('tag-warm', 'Dernier projet'));
-    tags.appendChild(tag('tag-green', 'Public'));
+    if (latest) tags.appendChild(tag('tag-warm', TX.latest));
+    tags.appendChild(tag('tag-green', TX.pub));
     if (r.language) tags.appendChild(tag('', r.language));
     var h = document.createElement('h3'); h.textContent = r.name;
     var d = document.createElement('p'); d.textContent = desc;
     var m = document.createElement('p'); m.className = 'meta';
-    m.textContent = 'Mis à jour le ' + new Date(r.pushed_at).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+    m.textContent = TX.updated + ' ' + new Date(r.pushed_at).toLocaleDateString(TX.loc, { day: 'numeric', month: 'long', year: 'numeric' });
     a.appendChild(tags); a.appendChild(h); a.appendChild(d); a.appendChild(m);
     return a;
   }
