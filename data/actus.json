@@ -2,8 +2,8 @@
   {
     "date": "2026-12-20",
     "url": {
-      "fr": "actualites/nouvelles-pages-et-langue/",
-      "en": "en/news/new-pages-and-language/"
+      "fr": "actualites/modele-de-billet/",
+      "en": "en/news/post-template/"
     },
     "image": "image/news1.jpg",
     "featured": true,
@@ -16,12 +16,12 @@
       ]
     },
     "title": {
-      "fr": "Nouvelles pages, langue et affichage",
-      "en": "New pages, language and display"
+      "fr": "Modèle de billet d’actualité",
+      "en": "News post template"
     },
     "description": {
-      "fr": "Version anglaise, thème clair/sombre et pages d’information légale.",
-      "en": "English version, light/dark theme and legal information pages."
+      "fr": "Page modèle pour publier un billet.",
+      "en": "Template page for publishing a post."
     }
   },
   {
