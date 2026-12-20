@@ -1,20 +1,77 @@
 [
   {
-    "date": "2026-12-19",
-    "url": { "fr": "parcours/", "en": "en/resume/" },
-    "image": "image/news2.jpg",
+    "date": "2026-12-20",
+    "url": {
+      "fr": "actualites/nouvelles-pages-et-langue/",
+      "en": "en/news/new-pages-and-language/"
+    },
+    "image": "image/news1.jpg",
     "featured": true,
-    "tags": { "fr": ["Parcours"], "en": ["Background"] },
-    "title": { "fr": "Parcours / CV en ligne", "en": "Resume / CV online" },
-    "description": { "fr": "Mon expérience, ma formation et mes compétences, en tuiles.", "en": "My experience, education and skills, in tiles." }
+    "tags": {
+      "fr": [
+        "Site"
+      ],
+      "en": [
+        "Website"
+      ]
+    },
+    "title": {
+      "fr": "Nouvelles pages, langue et affichage",
+      "en": "New pages, language and display"
+    },
+    "description": {
+      "fr": "Version anglaise, thème clair/sombre et pages d’information légale.",
+      "en": "English version, light/dark theme and legal information pages."
+    }
   },
   {
     "date": "2026-12-19",
-    "url": { "fr": "projets/", "en": "en/projects/" },
+    "url": {
+      "fr": "parcours/",
+      "en": "en/resume/"
+    },
+    "image": "image/news2.jpg",
+    "featured": false,
+    "tags": {
+      "fr": [
+        "Parcours"
+      ],
+      "en": [
+        "Background"
+      ]
+    },
+    "title": {
+      "fr": "Parcours / CV en ligne",
+      "en": "Resume / CV online"
+    },
+    "description": {
+      "fr": "Mon expérience, ma formation et mes compétences, en tuiles.",
+      "en": "My experience, education and skills, in tiles."
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "url": {
+      "fr": "projets/",
+      "en": "en/projects/"
+    },
     "image": "image/news1.jpg",
     "featured": false,
-    "tags": { "fr": ["Projets"], "en": ["Projects"] },
-    "title": { "fr": "Mes projets", "en": "My projects" },
-    "description": { "fr": "Retrouvez mes réalisations et mes dépôts de code.", "en": "Browse my work and code repositories." }
+    "tags": {
+      "fr": [
+        "Projets"
+      ],
+      "en": [
+        "Projects"
+      ]
+    },
+    "title": {
+      "fr": "Mes projets",
+      "en": "My projects"
+    },
+    "description": {
+      "fr": "Retrouvez mes réalisations et mes dépôts de code.",
+      "en": "Browse my work and code repositories."
+    }
   }
 ]
