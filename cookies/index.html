@@ -18,8 +18,9 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:image" content="https://guillaume-souede.github.io/image/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../css/main.css?v=22">
-<script src="../js/theme.js?v=22"></script>
+<link rel="stylesheet" href="../css/main.css?v=23">
+<script src="../js/theme.js?v=23"></script>
+<script src="../js/session.js?v=23" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -41,7 +42,7 @@
 <h2>Cookies</h2>
 <p>Ce site ne dépose <strong>aucun cookie</strong> : pas de mesure d’audience, pas de publicité, pas de traceur tiers. Il n’y a donc aucun consentement à recueillir ni bandeau à afficher.</p>
 <h2>Stockage local</h2>
-<p>Si vous choisissez un thème d’affichage (clair, sombre ou système) via « Paramètres d’affichage », ce choix est conservé dans le stockage local de votre navigateur (clé <code>theme</code>). Il reste sur votre appareil et n’est jamais transmis. Il est strictement nécessaire à votre préférence d’affichage.</p><p><button type="button" class="btn" id="reset-theme">Effacer mon choix de thème</button></p><p id="reset-ok" hidden>Votre choix a été effacé : le thème suit désormais celui de votre système.</p>
+<p>Si vous choisissez un thème d’affichage (clair, sombre ou système) via « Paramètres d’affichage », ce choix est conservé dans le stockage local de votre navigateur (clé <code>theme</code>). Il reste sur votre appareil et n’est jamais transmis. Il est strictement nécessaire à votre préférence d’affichage.</p><p>Si vous cliquez sur « Connexion à l’espace personnel », un repère horodaté (clé <code>perso</code>, 24 heures) est aussi conservé pour afficher « Mon espace personnel » à la place. Il ne prouve pas que vous êtes connecté et n’est jamais transmis.</p><p><button type="button" class="btn" id="reset-theme">Effacer mes choix</button></p><p id="reset-ok" hidden>Vos choix ont été effacés : le thème suit désormais celui de votre système.</p>
 <h2>Services tiers</h2>
 <p>L’espace personnel (Cloudflare Access) peut utiliser des cookies techniques d’authentification. Ils sont nécessaires à la connexion et ne servent à aucun autre usage.</p>
 </main>
@@ -79,7 +80,7 @@
 </footer>
 <script>
 (function(){var b=document.getElementById('reset-theme');if(!b)return;
-b.addEventListener('click',function(){try{localStorage.removeItem('theme');}catch(e){}
+b.addEventListener('click',function(){try{localStorage.removeItem('theme');localStorage.removeItem('perso');}catch(e){}
 document.documentElement.removeAttribute('data-theme');var m=document.getElementById('reset-ok');if(m)m.hidden=false;
 if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches){document.documentElement.setAttribute('data-theme','dark');}else{document.documentElement.setAttribute('data-theme','light');}});})();
 </script>

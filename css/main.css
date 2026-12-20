@@ -150,3 +150,4 @@ h1 + .cards, h1 + p + .cards { margin-top:24px; }
 /* Badge « Connecté » désactivé (code conservé) : supprimer la règle ci-dessous pour le réactiver */
 .login-ok-pill { display:none; }
 .sr-only { position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
+.login.is-on { font-weight:700; }
