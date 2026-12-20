@@ -1,37 +1,12 @@
 [
   {
-    "date": "2026-12-20",
-    "url": {
-      "fr": "actualites/modele-de-billet/",
-      "en": "en/news/post-template/"
-    },
-    "image": "image/news1.jpg",
-    "featured": true,
-    "tags": {
-      "fr": [
-        "Site"
-      ],
-      "en": [
-        "Website"
-      ]
-    },
-    "title": {
-      "fr": "Modèle de billet d’actualité",
-      "en": "News post template"
-    },
-    "description": {
-      "fr": "Page modèle pour publier un billet.",
-      "en": "Template page for publishing a post."
-    }
-  },
-  {
     "date": "2026-12-19",
     "url": {
       "fr": "parcours/",
       "en": "en/resume/"
     },
     "image": "image/news2.jpg",
-    "featured": false,
+    "featured": true,
     "tags": {
       "fr": [
         "Parcours"
