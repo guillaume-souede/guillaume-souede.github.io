@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Guillaume Souède – Gestion des cookies</title>
 <meta name="description" content="Gestion des cookies et du stockage local sur le site de Guillaume Souède.">
 <meta name="theme-color" content="#1a7f37">
@@ -18,9 +20,9 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:image" content="https://guillaume-souede.github.io/image/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../css/main.css?v=24">
-<script src="../js/theme.js?v=24"></script>
-<script src="../js/session.js?v=24" defer></script>
+<link rel="stylesheet" href="../css/main.css?v=25">
+<script src="../js/theme.js?v=25"></script>
+<script src="../js/session.js?v=25" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -78,11 +80,6 @@
 </form>
 </dialog>
 </footer>
-<script>
-(function(){var b=document.getElementById('reset-theme');if(!b)return;
-b.addEventListener('click',function(){try{localStorage.removeItem('theme');localStorage.removeItem('perso');}catch(e){}
-document.documentElement.removeAttribute('data-theme');var m=document.getElementById('reset-ok');if(m)m.hidden=false;
-if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches){document.documentElement.setAttribute('data-theme','dark');}else{document.documentElement.setAttribute('data-theme','light');}});})();
-</script>
+<script src="/js/reset.js?v=1" defer></script>
 </body>
 </html>
